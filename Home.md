@@ -37,4 +37,14 @@ The pipeline documentation is divided into independent modules, use the links be
   * *False positive/negative curation via genome browsers (IGV/JBrowse) and a critical review of the baseline AI model.*
 
 ---
+## Paths for instructor review
+
+The following path locations target the report files:
+
+*   **Pre-trimming MultiQC Report:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/01_multiqc_raw_report.html`
+*   **Post-trimming MultiQC Report:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/02_multiqc_trimmed_report.html`
+*   **BWA-MEM2 Alignment MultiQC Report:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/03_multiqc_alignment_report.html`
+*   **BCFtools Stats - RAW SNP Set:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/04_variant_calling/yeast_data.raw.stats.txt`
+*   **BCFtools Stats - GENTLE Filtered Set:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/05_filtering/yeast_data.gentle.stats.txt`
+*   **BCFtools Stats - STRINGENT Filtered Set:** `/nfs/home/agonza84/EPP622-2026-SNPCalling/results/05_filtering/yeast_data.stringent.stats.txt`
 
